@@ -1,0 +1,18 @@
+{
+  "name": "fallen-angels-md",
+  "version": "1.0.0",
+  "description": "Fallen Angels MD - Modern WhatsApp Multi Device Bot",
+  "private": true,
+  "license": "MIT",
+  "author": "Fallen Angels Team",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "echo \"Development mode coming soon\"",
+    "start": "echo \"Bot starting soon\"",
+    "build": "echo \"Build coming soon\""
+  }
+}
